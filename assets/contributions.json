@@ -1,46 +1,11 @@
 {
   "user": "FireFlamingo",
-  "refreshed": "2026-12-19T22:57:00Z",
+  "refreshed": "2026-12-20T01:49:00Z",
   "source": "https://github.com/users/FireFlamingo/contributions",
-  "periodStart": "2025-12-14",
-  "periodEnd": "2026-12-19",
+  "periodStart": "2025-12-21",
+  "periodEnd": "2026-12-20",
   "totalContributions": 374,
   "days": [
-    {
-      "date": "2025-12-14",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-15",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-16",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-17",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-18",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-19",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-20",
-      "level": 0,
-      "count": 0
-    },
     {
       "date": "2025-12-21",
       "level": 0,
@@ -1858,6 +1823,11 @@
     },
     {
       "date": "2026-12-19",
+      "level": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-12-20",
       "level": 0,
       "count": 0
     }
