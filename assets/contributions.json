@@ -1,9 +1,9 @@
 {
   "user": "FireFlamingo",
-  "refreshed": "2026-12-25T21:32:00Z",
+  "refreshed": "2026-12-26T01:41:00Z",
   "source": "https://github.com/users/FireFlamingo/contributions",
   "periodStart": "2025-12-21",
-  "periodEnd": "2026-12-25",
+  "periodEnd": "2026-12-26",
   "totalContributions": 391,
   "days": [
     {
@@ -1853,6 +1853,11 @@
     },
     {
       "date": "2026-12-25",
+      "level": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-12-26",
       "level": 0,
       "count": 0
     }
